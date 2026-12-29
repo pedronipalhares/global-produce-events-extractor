@@ -1,0 +1,32 @@
+{
+  "name": "Global · Produce events",
+  "hosts": [
+    "api.fda.gov",
+    "data.bts.gov",
+    "hts.usitc.gov",
+    "www.federalregister.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_produce_events",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_PRODUCE_RECALLS.csv",
+          "GLOBAL_PRODUCE_RECALLS_STATUS.csv",
+          "GLOBAL_PRODUCE_REGULATIONS.csv",
+          "GLOBAL_PRODUCE_REGULATIONS_STATUS.csv",
+          "US_AVOCADO_TARIFF_SNAPSHOTS.csv",
+          "US_AVOCADO_TARIFF_SNAPSHOTS_STATUS.csv",
+          "US_MEXICO_BORDER_TRUCKS_MONTHLY.csv",
+          "US_MEXICO_BORDER_TRUCKS_MONTHLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
